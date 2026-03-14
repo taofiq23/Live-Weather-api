@@ -6,3 +6,14 @@ frontend/build/
 frontend/public/videos/default.mp4
 __pycache__/
 *.pyc
+
+.vscode/
+.alcache/
+.alpackages/
+.snapshots/
+.output/
+*.app
+rad.json
+*.g.xlf
+*.flf
+TestResults.xml
